@@ -8,7 +8,7 @@
 
 [![Website](https://img.shields.io/badge/Website-d25.dhiraj.live-007ACC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://d25.dhiraj.live)
 [![Email](https://img.shields.io/badge/Email-d25softwares%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:d25softwares@gmail.com)
-[![GitHub](https://img.shields.io/badge/Organization-d25--Software-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d25Global)
+[![GitHub](https://img.shields.io/badge/Organization-d25Global-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d25Global)
 
 ---
 
