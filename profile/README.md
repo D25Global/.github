@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/346748494?s=400&u=ccd4138de7e0caadb1e5fd70d9d6be126f784319&v=4" alt="D25 Technologies Logo" width="180" height="180" />
+<img src="https://avatars.githubusercontent.com/u/346748494?s=400&u=ccd4138de7e0caadb1e5fd70d9d6be126f784319&v=4" alt="D25 Global Logo" width="180" height="180" />
 
-# ⚡ D25 TECHNOLOGIES
+# D25 GLOBAL
 
 ### *Driven by Innovation. Built for the Future.*
 
 [![Website](https://img.shields.io/badge/Website-d25.dhiraj.live-007ACC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://d25.dhiraj.live)
 [![Email](https://img.shields.io/badge/Email-d25softwares%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:d25softwares@gmail.com)
-[![GitHub](https://img.shields.io/badge/Organization-d25--Software-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d25-Software)
+[![GitHub](https://img.shields.io/badge/Organization-d25--Software-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d25Global)
 
 ---
 
@@ -33,9 +33,9 @@
 | Domain | Engineering Focus | Primary Stack |
 | :--- | :--- | :--- |
 | **🌐 Web Engineering** | Micro-frontends, Server-Side Rendering (SSR), Real-time WebSockets, Jamstack | `Next.js` `React` `TypeScript` `TailwindCSS` |
-| **📱 Mobile Solutions** | Cross-platform architecture, Offline-first synchronization, Native bridges | `React Native` `Flutter` `Android/iOS` |
-| **🤖 AI & Machine Learning** | Custom LLM fine-tuning, Computer Vision, RAG architectures, Model Quantization | `PyTorch` `TensorFlow` `Hugging Face` `OpenCV` |
-| **🧹 Data Pipelines** | Large-scale ETL, Automated Data Sanitization, Data Validation, Vector DB Storage | `Pandas` `NumPy` `Apache Airflow` `Pinecone` |
+| **📱 Mobile Solutions** | Cross-platform architecture, Offline-first synchronisation, Native bridges | `React Native` `Flutter` `Android/iOS` |
+| **🤖 AI & Machine Learning** | Custom LLM fine-tuning, Computer Vision, RAG architectures, Model Quantisation | `PyTorch` `TensorFlow` `Hugging Face` `OpenCV` |
+| **🧹 Data Pipelines** | Large-scale ETL, Automated Data Sanitisation, Data Validation, Vector DB Storage | `Pandas` `NumPy` `Apache Airflow` `Pinecone` |
 | **⚡ Workflow Automation** | Headless browser automation, API Aggregation, Distributed Cron Systems | `Python` `Playwright` `Selenium` `FastAPI` |
 
 ---
@@ -59,7 +59,7 @@ sequenceDiagram
     Core->>Core: Model Training & Full-Stack Development
     Core->>QA: Deployment Candidate (Staging Build)
     QA->>QA: Automated Testing & Model Accuracy Verification
-    QA-->>Core: Optimization Feedback Loops (if needed)
+    QA-->>Core: Optimisation Feedback Loops (if needed)
     QA->>Prod: Zero-Downtime Deployment
     Prod-->>Client: Live Production Systems & Analytics Dashboard
 ```
@@ -96,9 +96,9 @@ sequenceDiagram
 ```
    Quality Metric              Target Standard            Status
    --------------------------------------------------------------
-   Data Sanitization Accuracy   > 99.4% Integrity          [ PASSED ]
+   Data Sanitisation Accuracy   > 99.4% Integrity          [ PASSED ]
    Web Lighthouse Score         > 95+ (Perf/SEO/Access)    [ PASSED ]
-   AI Inference Response Time   < 120ms (Quantized)        [ PASSED ]
+   AI Inference Response Time   < 120ms (Quantised)        [ PASSED ]
    Code Test Coverage           > 90% Unit & E2E           [ PASSED ]
 ```
 
@@ -110,7 +110,7 @@ Whether you need a custom AI deployment, robust data cleansing, full-stack appli
 
 - 🌐 **Web Portal:** [d25.dhiraj.live](https://d25.dhiraj.live)
 - 📧 **Direct Contact:** [d25softwares@gmail.com](mailto:d25softwares@gmail.com)
-- 🐙 **GitHub Org:** [github.com/d25-Software](https://github.com/d25-Software)
+- 🐙 **GitHub Org:** [github.com/d25Global](https://github.com/d25Global)
 
 ---
 
