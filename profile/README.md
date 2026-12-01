@@ -25,44 +25,6 @@
 
 ---
 
-## 📐 Ecosystem Architecture Flow
-
-The D25 execution engine bridges raw data, custom machine learning pipelines, scalable backend microservices, and high-performance client applications.
-
-```mermaid
-graph TD
-    %% Custom Styling
-    classDef dataStyle fill:#1e1e2e,stroke:#89b4fa,stroke-width:2px,color:#cdd6f4;
-    classDef aiStyle fill:#1e1e2e,stroke:#a6e3a1,stroke-width:2px,color:#cdd6f4;
-    classDef appStyle fill:#1e1e2e,stroke:#f9e2af,stroke-width:2px,color:#cdd6f4;
-    classDef autoStyle fill:#1e1e2e,stroke:#f38ba8,stroke-width:2px,color:#cdd6f4;
-
-    subgraph Data_Pipeline ["1. Data Cleaning & Engineering"]
-        A1[Raw Unstructured Inputs] --> A2[ETL & Deduplication]
-        A2 --> A3[Sanitized Vector Datasets]
-    end
-
-    subgraph AI_Core ["2. Model Training & NLP Engines"]
-        A3 --> B1[Model Training & Fine-Tuning]
-        B1 --> B2[Model Evaluation & Quantization]
-        B2 --> B3[API Inference Endpoints]
-    end
-
-    subgraph Application_Layer ["3. Web & Mobile Solutions"]
-        B3 --> C1[Full-Stack Web App]
-        B3 --> C2[Native Mobile App]
-    end
-
-    subgraph Automation_Layer ["4. Automated Enterprise Ops"]
-        C1 & C2 --> D1[API Middleware Integrations]
-        D1 --> D2[Process Bots & Scheduled Workflows]
-    end
-
-    class A1,A2,A3 dataStyle;
-    class B1,B2,B3 aiStyle;
-    class C1,C2 appStyle;
-    class D1,D2 autoStyle;
-```
 
 ---
 
