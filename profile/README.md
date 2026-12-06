@@ -108,8 +108,8 @@ sequenceDiagram
 
 Whether you need a custom AI deployment, robust data cleansing, full-stack application development, or process automation, **D25** is built to deliver.
 
-- 🌐 **Web Portal:** [d25.dhiraj.live](https://d25.dhiraj.live)
-- 📧 **Direct Contact:** [d25softwares@gmail.com](mailto:d25softwares@gmail.com)
+- 🌐 **Web Portal:** [d25.dhiraj.live](https://d25.live)
+- 📧 **Direct Contact:** [d25softwares@gmail.com](mailto:contact@d25.com)
 - 🐙 **GitHub Org:** [github.com/d25Global](https://github.com/d25Global)
 
 ---
