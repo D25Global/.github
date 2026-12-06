@@ -6,25 +6,23 @@
 
 ### *Driven by Innovation. Built for the Future.*
 
-[![Website](https://img.shields.io/badge/Website-d25.dhiraj.live-007ACC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://d25.dhiraj.live)
-[![Email](https://img.shields.io/badge/Email-d25softwares%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:d25softwares@gmail.com)
-[![GitHub](https://img.shields.io/badge/Organization-d25Global-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d25Global)
+[![Website](https://img.shields.io/badge/Website-d25.live-007ACC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://d25.live)
+[![Contact](https://img.shields.io/badge/Contact-conract@d25.live-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:conract@d25.live)
+[![Admin](https://img.shields.io/badge/Admin-admin@d25.live-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:admin@d25.live)
+[![GitHub](https://img.shields.io/badge/Organization-D25Global-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/D25Global)
 
 ---
 
-```
-  ____ ___  ____  
- |  _ \___ \|  _ \ 
- | | | |__) | |_) |
- | |_| / __/|  __/ 
- |____/_____|_|    
+```text
+  ____  ____   _____   ____   
+ |  _ \|___ \ / ___| |___ \  
+ | | | | __) | |___   __) | 
+ | |_| |/ __/ \___ \ / __/  
+ |____/|_____| |___/|_____| 
  DIGITAL DEVELOPMENT & AI SYSTEMS
 ```
 
 </div>
-
----
-
 
 ---
 
@@ -34,13 +32,13 @@
 | :--- | :--- | :--- |
 | **🌐 Web Engineering** | Micro-frontends, Server-Side Rendering (SSR), Real-time WebSockets, Jamstack | `Next.js` `React` `TypeScript` `TailwindCSS` |
 | **📱 Mobile Solutions** | Cross-platform architecture, Offline-first synchronisation, Native bridges | `React Native` `Flutter` `Android/iOS` |
-| **🤖 AI & Machine Learning** | Custom LLM fine-tuning, Computer Vision, RAG architectures, Model Quantisation | `PyTorch` `TensorFlow` `Hugging Face` `OpenCV` |
-| **🧹 Data Pipelines** | Large-scale ETL, Automated Data Sanitisation, Data Validation, Vector DB Storage | `Pandas` `NumPy` `Apache Airflow` `Pinecone` |
-| **⚡ Workflow Automation** | Headless browser automation, API Aggregation, Distributed Cron Systems | `Python` `Playwright` `Selenium` `FastAPI` |
+| **🧠 AI & Machine Learning** | Custom LLM fine-tuning, Computer Vision, RAG architectures, Model Quantisation | `PyTorch` `TensorFlow` `Hugging Face` `OpenCV` |
+| **📊 Data Pipelines** | Large-scale ETL, Automated Data Sanitisation, Data Validation, Vector DB Storage | `Pandas` `NumPy` `Apache Airflow` `Pinecone` |
+| **🤖 Workflow Automation** | Headless browser automation, API Aggregation, Distributed Cron Systems | `Python` `Playwright` `Selenium` `FastAPI` |
 
 ---
 
-## 🔄 Delivery Lifecycle Workflow
+## 📦 Delivery Lifecycle Workflow
 
 Every D25 engagement follows a rigorous, feedback-driven development cycle engineered for rapid iteration and zero-downtime deployment:
 
@@ -59,14 +57,14 @@ sequenceDiagram
     Core->>Core: Model Training & Full-Stack Development
     Core->>QA: Deployment Candidate (Staging Build)
     QA->>QA: Automated Testing & Model Accuracy Verification
-    QA-->>Core: Optimisation Feedback Loops (if needed)
+    QA-->>Core: Optimization Feedback Loops (if needed)
     QA->>Prod: Zero-Downtime Deployment
     Prod-->>Client: Live Production Systems & Analytics Dashboard
 ```
 
 ---
 
-## ⚡ Tech Stack & Tools Matrix
+## 🧪 Tech Stack & Tools Matrix
 
 ### Frontend & Mobile
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -85,32 +83,20 @@ sequenceDiagram
 ### AI, ML & Data Pipelines
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 
 ---
 
-## 📈 Performance & Quality Benchmarks
-
-```
-   Quality Metric              Target Standard            Status
-   --------------------------------------------------------------
-   Data Sanitisation Accuracy   > 99.4% Integrity          [ PASSED ]
-   Web Lighthouse Score         > 95+ (Perf/SEO/Access)    [ PASSED ]
-   AI Inference Response Time   < 120ms (Quantised)        [ PASSED ]
-   Code Test Coverage           > 90% Unit & E2E           [ PASSED ]
-```
-
----
-
-## 🤝 Connect & Collaborate
+## 🔗 Connect & Collaborate
 
 Whether you need a custom AI deployment, robust data cleansing, full-stack application development, or process automation, **D25** is built to deliver.
 
-- 🌐 **Web Portal:** [d25.dhiraj.live](https://d25.live)
-- 📧 **Direct Contact:** [d25softwares@gmail.com](mailto:contact@d25.com)
-- 🐙 **GitHub Org:** [github.com/d25Global](https://github.com/d25Global)
+- 🌐 **Website:** [www.d25.live](https://d25.live)
+- 📧 **Contact:** [conract@d25.live](mailto:conract@d25.live)
+- 🔐 **Admin:** [admin@d25.live](mailto:admin@d25.live)
+- 🐙 **GitHub:** [github.com/D25Global](https://github.com/D25Global)
 
 ---
 
