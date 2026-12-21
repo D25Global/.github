@@ -18,7 +18,7 @@ Security updates are applied to the latest active releases and the `main` branch
 Instead, please report them privately through one of the following channels:
 
 1. **GitHub Private Vulnerability Reporting (Preferred):** Navigate to the **Security** tab of the affected repository and click **"Report a vulnerability"** to open a confidential advisory.
-2. **Email:** Send a detailed report to **d25softwares@gmail.com** *(replace with `security@d25.dhiraj.live` once configured)* with the subject line `[SECURITY] <Repository Name> - <Brief Summary>`.
+2. **Email:** Send a detailed report to **conatct@d25.live**  with the subject line `[SECURITY] <Repository Name> - <Brief Summary>`.
 
 ### What to Include
 To help us triage and resolve the issue quickly, please include:
